@@ -60,3 +60,5 @@ timestamp,stage,rows_written,status,detail
 2026-11-26T16:16:25+00:00,load,789,success,
 2026-11-27T16:01:13+00:00,extract_daily,3,success,
 2026-11-27T16:01:14+00:00,load,792,success,
+2026-11-28T14:57:42+00:00,extract_daily,3,success,
+2026-11-28T14:57:43+00:00,load,795,success,
